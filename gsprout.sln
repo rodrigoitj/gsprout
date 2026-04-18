@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gsprout", "gsprout.csproj", "{B7CB9B90-BD0F-2BA0-E421-0DF426B9943E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7CB9B90-BD0F-2BA0-E421-0DF426B9943E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7CB9B90-BD0F-2BA0-E421-0DF426B9943E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7CB9B90-BD0F-2BA0-E421-0DF426B9943E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7CB9B90-BD0F-2BA0-E421-0DF426B9943E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C1C2EE7-E66E-4337-AB66-C33A32DBFC2C}
+	EndGlobalSection
+EndGlobal
